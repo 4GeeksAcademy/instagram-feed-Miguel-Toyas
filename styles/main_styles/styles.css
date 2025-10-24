@@ -1,0 +1,53 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.feed {
+    width: 100%;
+    min-height: 100dvh;
+    background-color: #eaeaea;
+    display: flex;
+    flex-direction: column;
+}
+
+.header {
+    background-color: white;
+    padding: 10px 0;
+    display: flex;
+    justify-content: center;
+}
+
+.align-h1 {
+    width: 720px;
+}
+
+.photo-feed {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    padding: 50px 0;
+}
+
+.card {
+    width: 720px;
+    background-color: white;
+    border-radius: 10px;
+    margin: 50px 0;
+}
+
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+}
+
+img {
+    max-width: 720px;
+}
+
+.description {
+    padding: 20px 30px;
+}
